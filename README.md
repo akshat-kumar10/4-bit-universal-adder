@@ -33,6 +33,8 @@ The core trick of this circuit relies on XOR gates and the initial carry-in:
 6. Click **Run Simulation** -> **Run Behavioral Simulation**.
 7. Observe the waveforms!
 
+![RTL Schematic](RTL_adder.png)
+
 ## Interpreting the `Cout` Signal
 The meaning of the `Cout` (Carry Out) bit changes depending on the mode:
 * **Addition (`M = 0`):** * `Cout = 1`: Overflow occurred (Result > 15).
